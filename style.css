@@ -1,0 +1,22 @@
+body {
+    background-color: #fdf1f5;
+}
+
+.bg-pink {
+    background-color: #d63384 !important;
+}
+
+.btn-pink {
+    background-color: #d63384;
+    color: white;
+}
+
+.btn-pink:hover {
+    background-color: #b0256b;
+    color: white;
+}
+
+.product-card {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
